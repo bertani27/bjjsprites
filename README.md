@@ -25,3 +25,7 @@
 - Fighter A (the first named, the winner in `w`) is "Brazilian Jiu-jitsu Fighter Free" by Tulio Portela on Sketchfab (https://sketchfab.com/3d-models/brazilian-jiu-jitsu-fighter-free-f44cfefad45e4ea69dd780886eb0fbf5). The licence line of that page could not be read when this was written; the author's other free models there are under Creative Commons Attribution, so credit is given here. Check that page before any other use.
 - Fighter B is the Mint "Jiu Jitsu Fighter" (CC0) used in `g/`.
 - Both are static meshes; a skeleton and skin weights were added here to pose them. `<min>` sets gis and belt as in `g/`.
+
+## g3/: the Sketchfab fighter on both sides
+
+`g3/` holds the same frames with "Brazilian Jiu-jitsu Fighter Free" by Tulio Portela (see `g2/` for the link and the note on its licence) as both fighters. They differ by the colour of the gi; `<min>` sets gis and belt as in `g/`.
