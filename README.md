@@ -29,3 +29,26 @@
 ## g3/: the Sketchfab fighter on both sides
 
 `g3/` holds the same frames with "Brazilian Jiu-jitsu Fighter Free" by Tulio Portela (see `g2/` for the link and the note on its licence) as both fighters. They differ by the colour of the gi; `<min>` sets gis and belt as in `g/`.
+
+## g4/: 10 match-ups of gi colours
+
+`g4/` holds the same frames (`s`, `w`, `r<roll>_<frame>`) with the Sketchfab fighter of `g3/` on both sides, in 10 match-ups. The name ends in `_<n>.png`, where `n` is the match-up, no longer the match length:
+
+| n | fighter A | fighter B | belts |
+| --- | --- | --- | --- |
+| 0 | white | blue | white |
+| 1 | black | white | blue |
+| 2 | blue | black | purple |
+| 3 | grey | navy | brown |
+| 4 | black | blue | black |
+| 5 | white | black | black |
+| 6 | green | white | purple |
+| 7 | pink | black | blue |
+| 8 | navy | red | brown |
+| 9 | red | grey | white |
+
+The gi and belt colours are painted into the model's texture; skin, tattoos and patches stay as the author made them.
+
+## w/: screen patterns
+
+`w/asanoha.png` and `w/seigaiha.png` are the two folding-screen patterns of the widget (hemp leaf and sea waves) as line pictures on a clear ground, 1200 px wide. They were drawn by this project's own code; the widget lays them over a wall in the dojo's colour.
