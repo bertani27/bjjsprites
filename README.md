@@ -17,3 +17,11 @@
 - The model is "Jiu Jitsu Fighter" from Mint's free library (https://mint.gg/free-3d-models/jiu-jitsu-fighter), CC0 1.0. It is a static mesh; a skeleton and skin weights were added here to pose it.
 - The head is part of the model, so `g/` has no `_f` layers and needs nothing from `h/`.
 - Both fighters are the same model. `<min>` sets the gis and the belt: 5 white and blue gi with white belts, 6 black and white with blue belts, 7 blue and black with purple belts, 8 blue and white with brown belts, 10 black and blue with black belts.
+
+## g2/: frames with 2 different ready-made fighters
+
+`g2/` holds the same frames as `g/`, with a different model for each fighter.
+
+- Fighter A (the first named, the winner in `w`) is "Brazilian Jiu-jitsu Fighter Free" by Tulio Portela on Sketchfab (https://sketchfab.com/3d-models/brazilian-jiu-jitsu-fighter-free-f44cfefad45e4ea69dd780886eb0fbf5). The licence line of that page could not be read when this was written; the author's other free models there are under Creative Commons Attribution, so credit is given here. Check that page before any other use.
+- Fighter B is the Mint "Jiu Jitsu Fighter" (CC0) used in `g/`.
+- Both are static meshes; a skeleton and skin weights were added here to pose them. `<min>` sets gis and belt as in `g/`.
