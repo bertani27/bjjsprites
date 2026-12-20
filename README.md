@@ -22,13 +22,13 @@
 
 `g2/` holds the same frames as `g/`, with a different model for each fighter.
 
-- Fighter A (the first named, the winner in `w`) is "Brazilian Jiu-jitsu Fighter Free" by Tulio Portela on Sketchfab (https://sketchfab.com/3d-models/brazilian-jiu-jitsu-fighter-free-f44cfefad45e4ea69dd780886eb0fbf5). The licence line of that page could not be read when this was written; the author's other free models there are under Creative Commons Attribution, so credit is given here. Check that page before any other use.
+- Fighter A (the first named, the winner in `w`) is "Brazilian Jiu-jitsu Fighter Free" by Tulio Portela on Sketchfab (https://sketchfab.com/3d-models/brazilian-jiu-jitsu-fighter-free-f44cfefad45e4ea69dd780886eb0fbf5). It is CC Attribution (CC-BY 4.0), as its Sketchfab page states.
 - Fighter B is the Mint "Jiu Jitsu Fighter" (CC0) used in `g/`.
 - Both are static meshes; a skeleton and skin weights were added here to pose them. `<min>` sets gis and belt as in `g/`.
 
 ## g3/: the Sketchfab fighter on both sides
 
-`g3/` holds the same frames with "Brazilian Jiu-jitsu Fighter Free" by Tulio Portela (see `g2/` for the link and the note on its licence) as both fighters. They differ by the colour of the gi; `<min>` sets gis and belt as in `g/`.
+`g3/` holds the same frames with "Brazilian Jiu-jitsu Fighter Free" by Tulio Portela (see `g2/` for the link and its licence) as both fighters. They differ by the colour of the gi; `<min>` sets gis and belt as in `g/`.
 
 ## g4/: 10 match-ups of gi colours
 
@@ -48,6 +48,30 @@
 | 9 | red | grey | white |
 
 The gi and belt colours are painted into the model's texture; skin, tattoos and patches stay as the author made them.
+
+## g5/: 2 different fighters, 10 match-ups
+
+`g5/` holds the same frames (`s`, `w`, `r<roll>_<frame>`, each `_<n>.png`) with a different man on each side:
+
+- "Bald" is "Brazilian Jiu-jitsu Fighter Free" by Tulio Portela (the fighter of `g2/` to `g4/`), CC-BY 4.0.
+- "Beard" is "Brazilian Jiu-Jitsu Fighter BJJ Gi 3D Character" by Tulio Portela (https://sketchfab.com/3d-models/brazilian-jiu-jitsu-fighter-bjj-gi-3d-character-f5f1d7ef88db422ca060fc54780685e3), CC-BY 4.0. It is a static mesh; a skeleton and skin weights were added here to pose it.
+
+Changes made to both models: posed, and the gi and belt colours painted into the texture. Fighter A wins in `w`.
+
+| n | fighter A | fighter B | belts |
+| --- | --- | --- | --- |
+| 0 | Bald, white | Beard, blue | white |
+| 1 | Bald, black | Beard, white | black |
+| 2 | Beard, black | Bald, blue | purple |
+| 3 | Beard, white | Bald, navy | brown |
+| 4 | Bald, blue | Beard, black | black |
+| 5 | Beard, white | Bald, black | black |
+| 6 | Bald, green | Beard, white | purple |
+| 7 | Beard, pink | Bald, black | blue |
+| 8 | Bald, navy | Beard, red | brown |
+| 9 | Beard, red | Bald, grey | white |
+
+From `g5/` on, the skinning carries the chest's skin along with the shoulder joints and spreads the upper arm's twist from the shoulder to the elbow. Shoulders still look wrong in some positions.
 
 ## w/: screen patterns
 
