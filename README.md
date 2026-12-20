@@ -73,6 +73,21 @@ Changes made to both models: posed, and the gi and belt colours painted into the
 
 From `g5/` on, the skinning carries the chest's skin along with the shoulder joints and spreads the upper arm's twist from the shoulder to the elbow. Shoulders still look wrong in some positions.
 
+## g6/: g5 with reworked shoulders
+
+`g6/` holds the same frames as `g5/` (`s`, `w`, `r<roll>_<frame>`, each `_<n>.png`), with the same 2 fighters and the same 10 match-ups (see the table under `g5/`):
+
+- "Bald" is "Brazilian Jiu-jitsu Fighter Free" by Tulio Portela (https://sketchfab.com/3d-models/brazilian-jiu-jitsu-fighter-free-f44cfefad45e4ea69dd780886eb0fbf5), CC-BY 4.0.
+- "Beard" is "Brazilian Jiu-Jitsu Fighter BJJ Gi 3D Character" by Tulio Portela (https://sketchfab.com/3d-models/brazilian-jiu-jitsu-fighter-bjj-gi-3d-character-f5f1d7ef88db422ca060fc54780685e3), CC-BY 4.0.
+
+Changes made to both models: posed, the gi and belt colours painted into the texture, and new skin weights around the shoulders. Fighter A wins in `w`.
+
+What changed against `g5/`, only at the shoulders:
+
+- The deltoid now moves partly with the upper arm. In `g5/` it stayed on the chest, so the arm swung out from under it.
+- When a pose shrugs or reaches, the skin over the shoulder turns about the collarbone instead of sliding along.
+- Close around the shoulder joint, the skin that the chest and the arm share turns about the joint instead of being averaged, so it does not pinch.
+
 ## w/: screen patterns
 
 `w/asanoha.png` and `w/seigaiha.png` are the two folding-screen patterns of the widget (hemp leaf and sea waves) as line pictures on a clear ground, 1200 px wide. They were drawn by this project's own code; the widget lays them over a wall in the dojo's colour.
