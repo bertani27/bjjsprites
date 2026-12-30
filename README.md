@@ -73,6 +73,14 @@ Changes made to both models: posed, and the gi and belt colours painted into the
 
 From `g5/` on, the skinning carries the chest's skin along with the shoulder joints and spreads the upper arm's twist from the shoulder to the elbow. Shoulders still look wrong in some positions.
 
+## g6/: the same 10 match-ups with better shoulders
+
+`g6/` holds the same frames and match-ups as `g5/` (same names, same table, same models and credits). Only the skinning changed:
+
+- Each fighter got 2 clavicle bones. Each turns about the top of the breastbone so that the shoulder joint lands where the pose puts it, and carries the chest skin near that shoulder.
+- Around the shoulders the skin is blended with dual quaternions instead of linear blending, so it keeps its volume when the arm goes up, forward or across instead of thinning into a tube.
+- The upper arm's twist grows from none at the shoulder to all of it at mid-arm.
+
 ## w/: screen patterns
 
 `w/asanoha.png` and `w/seigaiha.png` are the two folding-screen patterns of the widget (hemp leaf and sea waves) as line pictures on a clear ground, 1200 px wide. They were drawn by this project's own code; the widget lays them over a wall in the dojo's colour.
