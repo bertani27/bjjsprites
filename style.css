@@ -21,7 +21,7 @@ h1,h2,p{margin:0}
 @keyframes edge{0%{opacity:.95}100%{opacity:0}}
 #stamp{position:fixed;left:0;right:0;top:24%;text-align:center;pointer-events:none;opacity:0;font:400 clamp(54px,17vmin,170px)/1 F4,sans-serif;color:var(--yel);-webkit-text-stroke:.05em #1B1400;paint-order:stroke fill;text-shadow:.05em .06em 0 #C2410C,.1em .12em 0 #1B1400}
 #stamp.go{animation:stamp 1.7s cubic-bezier(.2,1.4,.4,1) both}
-#stamp.quick{animation:stamp .95s cubic-bezier(.2,1.4,.4,1) both;font-size:clamp(90px,30vmin,300px)}
+#stamp.quick{animation:stamp .95s cubic-bezier(.2,1.4,.4,1) both}
 @keyframes stamp{0%{opacity:0;transform:scale(3.2) rotate(-14deg)}14%{opacity:1;transform:scale(1) rotate(-7deg)}75%{opacity:1;transform:scale(1.04) rotate(-7deg)}100%{opacity:0;transform:scale(1.25) rotate(-7deg)}}
 #flash{position:fixed;inset:0;background:var(--yel);opacity:0;pointer-events:none}
 .over #flash{animation:flash .9s ease-out 6}
@@ -54,7 +54,7 @@ h1{font-size:clamp(26px,7.4vmin,54px);font-weight:800;line-height:1.1}
 #wheel button{flex:0 0 64px;height:56px;scroll-snap-align:center;font-size:19px;opacity:.75}
 #wheel button[aria-pressed=true]{opacity:1;color:var(--yel);font-weight:800;white-space:nowrap}
 #clock{display:flex;justify-content:center;align-items:center;flex:none;margin-top:6px;line-height:1;white-space:nowrap;color:var(--c0);text-shadow:calc(var(--d)*1) calc(var(--d)*1) 0 var(--c1),calc(var(--d)*2) calc(var(--d)*2) 0 var(--c2)}
-#clock b{font-weight:inherit;text-align:center;display:block}
+#clock b{font-weight:inherit;text-align:center;display:block;flex:none}
 @keyframes beat{0%{transform:scale(1.05)}40%{transform:none}}
 #bar{display:flex;gap:6px;height:10px}
 #bar div{flex:1;border-radius:5px;background:#0007;overflow:hidden}
