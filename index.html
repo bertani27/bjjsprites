@@ -5,7 +5,7 @@
 <title>Jiu-Jitsu Match Timer</title>
 <meta name="claude:search" content="Jiu-jitsu (BJJ) match and round timer for the phone or a gym screen. Pick 3 to 30 minutes, rounds and rest, and press start: two 3D fighters roll through real positions in front of Japanese woodblock prints, with a loud horn when time is up.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0E2244">
+<meta name="theme-color" content="#EDE4D0">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -13,14 +13,11 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="art/icon-180.png">
 <link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <canvas id="stage" role="img"></canvas>
-<div id="grain"></div>
-<div id="mark" aria-hidden="true">柔術</div>
-<div id="flash"></div>
-<div id="edge"></div>
 <div id="stamp" aria-hidden="true"></div>
 <main>
   <header>
@@ -31,9 +28,8 @@
   </header>
   <div id="clock" role="timer"></div>
   <section id="panel">
-    <div id="info"><h1 id="title"></h1><p id="sub"></p></div>
+    <div id="info"><h1 id="title"></h1><p id="sub" hidden></p><p id="cap"></p></div>
     <div id="setup">
-      <div id="favs"></div>
       <div id="belts"></div>
       <div id="wheelbox"><button id="less" class="arrow"></button><div id="wheel" tabindex="0"></div><button id="more" class="arrow"></button></div>
     </div>
