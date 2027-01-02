@@ -24,8 +24,8 @@ header{display:flex;align-items:center;height:36px;margin-right:-12px;position:r
 #clock.stack b{height:.95em;line-height:.95em}
 #clock.stack b:nth-last-child(3){flex:0 0 100%;width:auto!important;height:0;overflow:hidden}
 #panel{margin-top:auto;display:flex;flex-direction:column;gap:12px}
-#info{display:flex;align-items:baseline;gap:12px;min-height:22px}
-h1{font-size:17px;font-weight:700;line-height:1.25}
+#info{display:flex;align-items:baseline;gap:12px;min-height:24px}
+h1{font-size:20px;font-weight:700;line-height:1.2}
 #cap{margin-left:auto;font-size:13px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #setup{display:flex;flex-direction:column;gap:8px}
 #belts{display:flex;gap:8px}
@@ -40,7 +40,7 @@ h1{font-size:17px;font-weight:700;line-height:1.25}
 #wheel::before,#wheel::after{content:"";flex:0 0 calc(50% - 32px)}
 #wheel button{flex:0 0 64px;height:44px;scroll-snap-align:center;font-size:16px;opacity:.72}
 #wheel button[aria-pressed=true]{opacity:1;font-weight:700;font-size:18px;white-space:nowrap}
-#bar{display:flex;gap:4px;height:4px}
+#bar{display:flex;gap:4px;height:6px}
 #bar div{flex:1;background:color-mix(in srgb,var(--on) 22%,transparent);overflow:hidden}
 #bar i{display:block;height:100%;background:var(--on)}
 #keys{display:flex;gap:8px;align-items:stretch}
